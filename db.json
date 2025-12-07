@@ -1,0 +1,29 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Teste",
+      "email": "teste@gmail.com",
+      "senha": "1234",
+      "escola": "EEM",
+      "serie": "3º Ano"
+    }
+  ],
+  "playlists": [
+    {
+      "id": 1,
+      "titulo": "Play no Humor",
+      "link": "https://open.spotify.com/playlist/37i9dQZF1DX3rxVfibe1L0"
+    },
+    {
+      "id": 2,
+      "titulo": "Relax",
+      "link": "https://open.spotify.com/playlist/37i9dQZF1DX3Ogo9pFvBkY"
+    },
+    {
+      "id": 3,
+      "titulo": "Motivacionais",
+      "link": "https://open.spotify.com/playlist/37i9dQZF1DX4fpCWaHOned"
+    }
+  ]
+}
